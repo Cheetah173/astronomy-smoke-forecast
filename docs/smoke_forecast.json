@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-31T07:59:22.082413Z",
+  "generated_utc": "2026-12-31T20:33:52.684058Z",
   "status": "partial",
   "location": {
     "name": "Robinson TX approximate",
@@ -8,11 +8,11 @@
     "longitude": -97.14
   },
   "timezone": "America/Chicago",
-  "noaa_model_cycle_utc": "2026-12-31T00:00:00Z",
+  "noaa_model_cycle_utc": "2026-12-31T12:00:00Z",
   "source_generated_utc": {
-    "noaa_column": "2026-12-31T07:57:32.322148Z",
-    "noaa_vertical": "2026-12-31T07:57:00.882522Z",
-    "cams": "2026-12-31T07:56:56.100124Z"
+    "noaa_column": "2026-12-31T20:32:01.152819Z",
+    "noaa_vertical": "2026-12-31T20:31:30.227463Z",
+    "cams": "2026-12-31T20:31:24.794249Z"
   },
   "source_files": [
     "noaa_timeseries.json",
@@ -25,9 +25,9 @@
     "noaa_column_sample_count": 9,
     "cams_aod_valid_hours": 9,
     "all_four_noaa_fields_available_at": [
-      "2026-12-30T20:00:00-06:00",
-      "2026-12-31T01:00:00-06:00",
-      "2026-12-31T04:00:00-06:00"
+      "2026-12-31T20:00:00-06:00",
+      "2027-01-01T01:00:00-06:00",
+      "2027-01-01T04:00:00-06:00"
     ]
   },
   "notes": [
@@ -40,9 +40,9 @@
   "warnings": [],
   "samples": [
     {
-      "valid_utc": "2026-12-31T02:00:00Z",
-      "valid_local": "2026-12-30T20:00:00-06:00",
-      "forecast_hour": 2,
+      "valid_utc": "2027-01-01T02:00:00Z",
+      "valid_local": "2026-12-31T20:00:00-06:00",
+      "forecast_hour": 14,
       "measurement_status": {
         "smoke_column_mg_m2": "available",
         "hrrr_aod": "available",
@@ -50,418 +50,118 @@
         "smoke_6000ft_agl_ug_m3": "available",
         "cams_total_aod": "available"
       },
-      "smoke_1000ft_agl_ug_m3": 0.2405,
-      "smoke_6000ft_agl_ug_m3": 0.1506,
-      "smoke_column_mg_m2": 0.43,
-      "hrrr_aod": 0.00192,
-      "cams_total_aod": 0.08,
-      "region": [
-        {
-          "label": "NW",
-          "latitude": 32.45,
-          "longitude": -98.34,
-          "smoke_column_mg_m2": 0.29,
-          "hrrr_aod": 0.0013,
-          "smoke_1000ft_agl_ug_m3": 0.108,
-          "smoke_6000ft_agl_ug_m3": 0.0941
-        },
-        {
-          "label": "N",
-          "latitude": 32.45,
-          "longitude": -97.14,
-          "smoke_column_mg_m2": 0.41,
-          "hrrr_aod": 0.00184,
-          "smoke_1000ft_agl_ug_m3": 0.1617,
-          "smoke_6000ft_agl_ug_m3": 0.0888
-        },
-        {
-          "label": "NE",
-          "latitude": 32.45,
-          "longitude": -95.94,
-          "smoke_column_mg_m2": 0.64,
-          "hrrr_aod": 0.00286,
-          "smoke_1000ft_agl_ug_m3": 0.3215,
-          "smoke_6000ft_agl_ug_m3": 0.1933
-        },
-        {
-          "label": "W",
-          "latitude": 31.45,
-          "longitude": -98.34,
-          "smoke_column_mg_m2": 0.37,
-          "hrrr_aod": 0.00164,
-          "smoke_1000ft_agl_ug_m3": 0.1555,
-          "smoke_6000ft_agl_ug_m3": 0.114
-        },
-        {
-          "label": "SITE",
-          "latitude": 31.45,
-          "longitude": -97.14,
-          "smoke_column_mg_m2": 0.43,
-          "hrrr_aod": 0.00192,
-          "smoke_1000ft_agl_ug_m3": 0.2405,
-          "smoke_6000ft_agl_ug_m3": 0.1506
-        },
-        {
-          "label": "E",
-          "latitude": 31.45,
-          "longitude": -95.94,
-          "smoke_column_mg_m2": 0.66,
-          "hrrr_aod": 0.00296,
-          "smoke_1000ft_agl_ug_m3": 0.6452,
-          "smoke_6000ft_agl_ug_m3": 0.1507
-        },
-        {
-          "label": "SW",
-          "latitude": 30.45,
-          "longitude": -98.34,
-          "smoke_column_mg_m2": 0.57,
-          "hrrr_aod": 0.00252,
-          "smoke_1000ft_agl_ug_m3": 0.1516,
-          "smoke_6000ft_agl_ug_m3": 0.1913
-        },
-        {
-          "label": "S",
-          "latitude": 30.45,
-          "longitude": -97.14,
-          "smoke_column_mg_m2": 0.39,
-          "hrrr_aod": 0.00174,
-          "smoke_1000ft_agl_ug_m3": 0.1564,
-          "smoke_6000ft_agl_ug_m3": 0.1816
-        },
-        {
-          "label": "SE",
-          "latitude": 30.45,
-          "longitude": -95.94,
-          "smoke_column_mg_m2": 1.14,
-          "hrrr_aod": 0.00506,
-          "smoke_1000ft_agl_ug_m3": 1.1481,
-          "smoke_6000ft_agl_ug_m3": 0.2307
-        }
-      ]
-    },
-    {
-      "valid_utc": "2026-12-31T03:00:00Z",
-      "valid_local": "2026-12-30T21:00:00-06:00",
-      "forecast_hour": 3,
-      "measurement_status": {
-        "smoke_column_mg_m2": "available",
-        "hrrr_aod": "available",
-        "smoke_1000ft_agl_ug_m3": "not_sampled_or_unavailable",
-        "smoke_6000ft_agl_ug_m3": "not_sampled_or_unavailable",
-        "cams_total_aod": "available"
-      },
-      "smoke_1000ft_agl_ug_m3": null,
-      "smoke_6000ft_agl_ug_m3": null,
-      "smoke_column_mg_m2": 0.61,
-      "hrrr_aod": 0.00271,
-      "cams_total_aod": 0.09,
-      "region": [
-        {
-          "label": "NW",
-          "latitude": 32.45,
-          "longitude": -98.34,
-          "smoke_column_mg_m2": 0.35,
-          "hrrr_aod": 0.00158,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "N",
-          "latitude": 32.45,
-          "longitude": -97.14,
-          "smoke_column_mg_m2": 0.58,
-          "hrrr_aod": 0.0026,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "NE",
-          "latitude": 32.45,
-          "longitude": -95.94,
-          "smoke_column_mg_m2": 0.81,
-          "hrrr_aod": 0.00361,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "W",
-          "latitude": 31.45,
-          "longitude": -98.34,
-          "smoke_column_mg_m2": 0.42,
-          "hrrr_aod": 0.00186,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "SITE",
-          "latitude": 31.45,
-          "longitude": -97.14,
-          "smoke_column_mg_m2": 0.61,
-          "hrrr_aod": 0.00271,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "E",
-          "latitude": 31.45,
-          "longitude": -95.94,
-          "smoke_column_mg_m2": 1.18,
-          "hrrr_aod": 0.00529,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "SW",
-          "latitude": 30.45,
-          "longitude": -98.34,
-          "smoke_column_mg_m2": 0.76,
-          "hrrr_aod": 0.00338,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "S",
-          "latitude": 30.45,
-          "longitude": -97.14,
-          "smoke_column_mg_m2": 0.57,
-          "hrrr_aod": 0.00255,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "SE",
-          "latitude": 30.45,
-          "longitude": -95.94,
-          "smoke_column_mg_m2": 1.42,
-          "hrrr_aod": 0.0063,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        }
-      ]
-    },
-    {
-      "valid_utc": "2026-12-31T04:00:00Z",
-      "valid_local": "2026-12-30T22:00:00-06:00",
-      "forecast_hour": 4,
-      "measurement_status": {
-        "smoke_column_mg_m2": "available",
-        "hrrr_aod": "available",
-        "smoke_1000ft_agl_ug_m3": "not_sampled_or_unavailable",
-        "smoke_6000ft_agl_ug_m3": "not_sampled_or_unavailable",
-        "cams_total_aod": "available"
-      },
-      "smoke_1000ft_agl_ug_m3": null,
-      "smoke_6000ft_agl_ug_m3": null,
-      "smoke_column_mg_m2": 0.508,
-      "hrrr_aod": 0.00226,
-      "cams_total_aod": 0.09,
-      "region": [
-        {
-          "label": "NW",
-          "latitude": 32.45,
-          "longitude": -98.34,
-          "smoke_column_mg_m2": 0.438,
-          "hrrr_aod": 0.00194,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "N",
-          "latitude": 32.45,
-          "longitude": -97.14,
-          "smoke_column_mg_m2": 0.514,
-          "hrrr_aod": 0.00229,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "NE",
-          "latitude": 32.45,
-          "longitude": -95.94,
-          "smoke_column_mg_m2": 0.728,
-          "hrrr_aod": 0.00326,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "W",
-          "latitude": 31.45,
-          "longitude": -98.34,
-          "smoke_column_mg_m2": 0.39,
-          "hrrr_aod": 0.00174,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "SITE",
-          "latitude": 31.45,
-          "longitude": -97.14,
-          "smoke_column_mg_m2": 0.508,
-          "hrrr_aod": 0.00226,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "E",
-          "latitude": 31.45,
-          "longitude": -95.94,
-          "smoke_column_mg_m2": 1.558,
-          "hrrr_aod": 0.00695,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "SW",
-          "latitude": 30.45,
-          "longitude": -98.34,
-          "smoke_column_mg_m2": 0.882,
-          "hrrr_aod": 0.00394,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "S",
-          "latitude": 30.45,
-          "longitude": -97.14,
-          "smoke_column_mg_m2": 0.624,
-          "hrrr_aod": 0.00278,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "SE",
-          "latitude": 30.45,
-          "longitude": -95.94,
-          "smoke_column_mg_m2": 1.136,
-          "hrrr_aod": 0.00502,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        }
-      ]
-    },
-    {
-      "valid_utc": "2026-12-31T05:00:00Z",
-      "valid_local": "2026-12-30T23:00:00-06:00",
-      "forecast_hour": 5,
-      "measurement_status": {
-        "smoke_column_mg_m2": "available",
-        "hrrr_aod": "available",
-        "smoke_1000ft_agl_ug_m3": "not_sampled_or_unavailable",
-        "smoke_6000ft_agl_ug_m3": "not_sampled_or_unavailable",
-        "cams_total_aod": "available"
-      },
-      "smoke_1000ft_agl_ug_m3": null,
-      "smoke_6000ft_agl_ug_m3": null,
-      "smoke_column_mg_m2": 0.564,
-      "hrrr_aod": 0.00251,
-      "cams_total_aod": 0.1,
-      "region": [
-        {
-          "label": "NW",
-          "latitude": 32.45,
-          "longitude": -98.34,
-          "smoke_column_mg_m2": 0.411,
-          "hrrr_aod": 0.00182,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "N",
-          "latitude": 32.45,
-          "longitude": -97.14,
-          "smoke_column_mg_m2": 0.615,
-          "hrrr_aod": 0.00274,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "NE",
-          "latitude": 32.45,
-          "longitude": -95.94,
-          "smoke_column_mg_m2": 0.589,
-          "hrrr_aod": 0.00263,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "W",
-          "latitude": 31.45,
-          "longitude": -98.34,
-          "smoke_column_mg_m2": 0.493,
-          "hrrr_aod": 0.00221,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "SITE",
-          "latitude": 31.45,
-          "longitude": -97.14,
-          "smoke_column_mg_m2": 0.564,
-          "hrrr_aod": 0.00251,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "E",
-          "latitude": 31.45,
-          "longitude": -95.94,
-          "smoke_column_mg_m2": 1.881,
-          "hrrr_aod": 0.00828,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "SW",
-          "latitude": 30.45,
-          "longitude": -98.34,
-          "smoke_column_mg_m2": 0.843,
-          "hrrr_aod": 0.00377,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "S",
-          "latitude": 30.45,
-          "longitude": -97.14,
-          "smoke_column_mg_m2": 0.721,
-          "hrrr_aod": 0.00322,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "SE",
-          "latitude": 30.45,
-          "longitude": -95.94,
-          "smoke_column_mg_m2": 0.862,
-          "hrrr_aod": 0.0038,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        }
-      ]
-    },
-    {
-      "valid_utc": "2026-12-31T06:00:00Z",
-      "valid_local": "2026-12-31T00:00:00-06:00",
-      "forecast_hour": 6,
-      "measurement_status": {
-        "smoke_column_mg_m2": "available",
-        "hrrr_aod": "available",
-        "smoke_1000ft_agl_ug_m3": "not_sampled_or_unavailable",
-        "smoke_6000ft_agl_ug_m3": "not_sampled_or_unavailable",
-        "cams_total_aod": "available"
-      },
-      "smoke_1000ft_agl_ug_m3": null,
-      "smoke_6000ft_agl_ug_m3": null,
-      "smoke_column_mg_m2": 0.526,
-      "hrrr_aod": 0.00234,
+      "smoke_1000ft_agl_ug_m3": 0.3938,
+      "smoke_6000ft_agl_ug_m3": 1.0545,
+      "smoke_column_mg_m2": 1.576,
+      "hrrr_aod": 0.00706,
       "cams_total_aod": 0.11,
       "region": [
         {
           "label": "NW",
           "latitude": 32.45,
           "longitude": -98.34,
-          "smoke_column_mg_m2": 0.57,
-          "hrrr_aod": 0.00255,
+          "smoke_column_mg_m2": 0.863,
+          "hrrr_aod": 0.00388,
+          "smoke_1000ft_agl_ug_m3": 0.1939,
+          "smoke_6000ft_agl_ug_m3": 0.333
+        },
+        {
+          "label": "N",
+          "latitude": 32.45,
+          "longitude": -97.14,
+          "smoke_column_mg_m2": 0.343,
+          "hrrr_aod": 0.00152,
+          "smoke_1000ft_agl_ug_m3": 0.3191,
+          "smoke_6000ft_agl_ug_m3": 0.0017
+        },
+        {
+          "label": "NE",
+          "latitude": 32.45,
+          "longitude": -95.94,
+          "smoke_column_mg_m2": 0.668,
+          "hrrr_aod": 0.00298,
+          "smoke_1000ft_agl_ug_m3": 0.2953,
+          "smoke_6000ft_agl_ug_m3": 0.1008
+        },
+        {
+          "label": "W",
+          "latitude": 31.45,
+          "longitude": -98.34,
+          "smoke_column_mg_m2": 1.53,
+          "hrrr_aod": 0.00687,
+          "smoke_1000ft_agl_ug_m3": 0.1077,
+          "smoke_6000ft_agl_ug_m3": 0.7317
+        },
+        {
+          "label": "SITE",
+          "latitude": 31.45,
+          "longitude": -97.14,
+          "smoke_column_mg_m2": 1.576,
+          "hrrr_aod": 0.00706,
+          "smoke_1000ft_agl_ug_m3": 0.3938,
+          "smoke_6000ft_agl_ug_m3": 1.0545
+        },
+        {
+          "label": "E",
+          "latitude": 31.45,
+          "longitude": -95.94,
+          "smoke_column_mg_m2": 0.793,
+          "hrrr_aod": 0.00355,
+          "smoke_1000ft_agl_ug_m3": 0.2077,
+          "smoke_6000ft_agl_ug_m3": 0.2292
+        },
+        {
+          "label": "SW",
+          "latitude": 30.45,
+          "longitude": -98.34,
+          "smoke_column_mg_m2": 2.87,
+          "hrrr_aod": 0.01288,
+          "smoke_1000ft_agl_ug_m3": 1.3444,
+          "smoke_6000ft_agl_ug_m3": 1.8211
+        },
+        {
+          "label": "S",
+          "latitude": 30.45,
+          "longitude": -97.14,
+          "smoke_column_mg_m2": 1.423,
+          "hrrr_aod": 0.00638,
+          "smoke_1000ft_agl_ug_m3": 0.2067,
+          "smoke_6000ft_agl_ug_m3": 0.1537
+        },
+        {
+          "label": "SE",
+          "latitude": 30.45,
+          "longitude": -95.94,
+          "smoke_column_mg_m2": 0.493,
+          "hrrr_aod": 0.00218,
+          "smoke_1000ft_agl_ug_m3": 0.2748,
+          "smoke_6000ft_agl_ug_m3": 0.1782
+        }
+      ]
+    },
+    {
+      "valid_utc": "2027-01-01T03:00:00Z",
+      "valid_local": "2026-12-31T21:00:00-06:00",
+      "forecast_hour": 15,
+      "measurement_status": {
+        "smoke_column_mg_m2": "available",
+        "hrrr_aod": "available",
+        "smoke_1000ft_agl_ug_m3": "not_sampled_or_unavailable",
+        "smoke_6000ft_agl_ug_m3": "not_sampled_or_unavailable",
+        "cams_total_aod": "available"
+      },
+      "smoke_1000ft_agl_ug_m3": null,
+      "smoke_6000ft_agl_ug_m3": null,
+      "smoke_column_mg_m2": 1.117,
+      "hrrr_aod": 0.00498,
+      "cams_total_aod": 0.09,
+      "region": [
+        {
+          "label": "NW",
+          "latitude": 32.45,
+          "longitude": -98.34,
+          "smoke_column_mg_m2": 1.176,
+          "hrrr_aod": 0.00528,
           "smoke_1000ft_agl_ug_m3": null,
           "smoke_6000ft_agl_ug_m3": null
         },
@@ -469,7 +169,207 @@
           "label": "N",
           "latitude": 32.45,
           "longitude": -97.14,
-          "smoke_column_mg_m2": 1.082,
+          "smoke_column_mg_m2": 0.367,
+          "hrrr_aod": 0.00162,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "NE",
+          "latitude": 32.45,
+          "longitude": -95.94,
+          "smoke_column_mg_m2": 0.62,
+          "hrrr_aod": 0.00274,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "W",
+          "latitude": 31.45,
+          "longitude": -98.34,
+          "smoke_column_mg_m2": 2.598,
+          "hrrr_aod": 0.01165,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "SITE",
+          "latitude": 31.45,
+          "longitude": -97.14,
+          "smoke_column_mg_m2": 1.117,
+          "hrrr_aod": 0.00498,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "E",
+          "latitude": 31.45,
+          "longitude": -95.94,
+          "smoke_column_mg_m2": 0.796,
+          "hrrr_aod": 0.00354,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "SW",
+          "latitude": 30.45,
+          "longitude": -98.34,
+          "smoke_column_mg_m2": 2.493,
+          "hrrr_aod": 0.01116,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "S",
+          "latitude": 30.45,
+          "longitude": -97.14,
+          "smoke_column_mg_m2": 2.204,
+          "hrrr_aod": 0.00988,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "SE",
+          "latitude": 30.45,
+          "longitude": -95.94,
+          "smoke_column_mg_m2": 0.372,
+          "hrrr_aod": 0.00165,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        }
+      ]
+    },
+    {
+      "valid_utc": "2027-01-01T04:00:00Z",
+      "valid_local": "2026-12-31T22:00:00-06:00",
+      "forecast_hour": 16,
+      "measurement_status": {
+        "smoke_column_mg_m2": "available",
+        "hrrr_aod": "available",
+        "smoke_1000ft_agl_ug_m3": "not_sampled_or_unavailable",
+        "smoke_6000ft_agl_ug_m3": "not_sampled_or_unavailable",
+        "cams_total_aod": "available"
+      },
+      "smoke_1000ft_agl_ug_m3": null,
+      "smoke_6000ft_agl_ug_m3": null,
+      "smoke_column_mg_m2": 0.976,
+      "hrrr_aod": 0.00435,
+      "cams_total_aod": 0.08,
+      "region": [
+        {
+          "label": "NW",
+          "latitude": 32.45,
+          "longitude": -98.34,
+          "smoke_column_mg_m2": 1.341,
+          "hrrr_aod": 0.00602,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "N",
+          "latitude": 32.45,
+          "longitude": -97.14,
+          "smoke_column_mg_m2": 0.402,
+          "hrrr_aod": 0.00178,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "NE",
+          "latitude": 32.45,
+          "longitude": -95.94,
+          "smoke_column_mg_m2": 0.613,
+          "hrrr_aod": 0.00272,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "W",
+          "latitude": 31.45,
+          "longitude": -98.34,
+          "smoke_column_mg_m2": 2.006,
+          "hrrr_aod": 0.00897,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "SITE",
+          "latitude": 31.45,
+          "longitude": -97.14,
+          "smoke_column_mg_m2": 0.976,
+          "hrrr_aod": 0.00435,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "E",
+          "latitude": 31.45,
+          "longitude": -95.94,
+          "smoke_column_mg_m2": 0.648,
+          "hrrr_aod": 0.00289,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "SW",
+          "latitude": 30.45,
+          "longitude": -98.34,
+          "smoke_column_mg_m2": 2.358,
+          "hrrr_aod": 0.01055,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "S",
+          "latitude": 30.45,
+          "longitude": -97.14,
+          "smoke_column_mg_m2": 1.982,
+          "hrrr_aod": 0.00888,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "SE",
+          "latitude": 30.45,
+          "longitude": -95.94,
+          "smoke_column_mg_m2": 0.784,
+          "hrrr_aod": 0.00351,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        }
+      ]
+    },
+    {
+      "valid_utc": "2027-01-01T05:00:00Z",
+      "valid_local": "2026-12-31T23:00:00-06:00",
+      "forecast_hour": 17,
+      "measurement_status": {
+        "smoke_column_mg_m2": "available",
+        "hrrr_aod": "available",
+        "smoke_1000ft_agl_ug_m3": "not_sampled_or_unavailable",
+        "smoke_6000ft_agl_ug_m3": "not_sampled_or_unavailable",
+        "cams_total_aod": "available"
+      },
+      "smoke_1000ft_agl_ug_m3": null,
+      "smoke_6000ft_agl_ug_m3": null,
+      "smoke_column_mg_m2": 1.266,
+      "hrrr_aod": 0.00566,
+      "cams_total_aod": 0.08,
+      "region": [
+        {
+          "label": "NW",
+          "latitude": 32.45,
+          "longitude": -98.34,
+          "smoke_column_mg_m2": 2.028,
+          "hrrr_aod": 0.0091,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "N",
+          "latitude": 32.45,
+          "longitude": -97.14,
+          "smoke_column_mg_m2": 1.086,
           "hrrr_aod": 0.00486,
           "smoke_1000ft_agl_ug_m3": null,
           "smoke_6000ft_agl_ug_m3": null
@@ -478,8 +378,8 @@
           "label": "NE",
           "latitude": 32.45,
           "longitude": -95.94,
-          "smoke_column_mg_m2": 1.183,
-          "hrrr_aod": 0.00534,
+          "smoke_column_mg_m2": 0.766,
+          "hrrr_aod": 0.00339,
           "smoke_1000ft_agl_ug_m3": null,
           "smoke_6000ft_agl_ug_m3": null
         },
@@ -487,8 +387,8 @@
           "label": "W",
           "latitude": 31.45,
           "longitude": -98.34,
-          "smoke_column_mg_m2": 1.259,
-          "hrrr_aod": 0.00564,
+          "smoke_column_mg_m2": 2.176,
+          "hrrr_aod": 0.00971,
           "smoke_1000ft_agl_ug_m3": null,
           "smoke_6000ft_agl_ug_m3": null
         },
@@ -496,8 +396,8 @@
           "label": "SITE",
           "latitude": 31.45,
           "longitude": -97.14,
-          "smoke_column_mg_m2": 0.526,
-          "hrrr_aod": 0.00234,
+          "smoke_column_mg_m2": 1.266,
+          "hrrr_aod": 0.00566,
           "smoke_1000ft_agl_ug_m3": null,
           "smoke_6000ft_agl_ug_m3": null
         },
@@ -505,8 +405,8 @@
           "label": "E",
           "latitude": 31.45,
           "longitude": -95.94,
-          "smoke_column_mg_m2": 1.915,
-          "hrrr_aod": 0.00826,
+          "smoke_column_mg_m2": 1.108,
+          "hrrr_aod": 0.00495,
           "smoke_1000ft_agl_ug_m3": null,
           "smoke_6000ft_agl_ug_m3": null
         },
@@ -514,8 +414,8 @@
           "label": "SW",
           "latitude": 30.45,
           "longitude": -98.34,
-          "smoke_column_mg_m2": 0.729,
-          "hrrr_aod": 0.00326,
+          "smoke_column_mg_m2": 2.181,
+          "hrrr_aod": 0.00976,
           "smoke_1000ft_agl_ug_m3": null,
           "smoke_6000ft_agl_ug_m3": null
         },
@@ -523,8 +423,8 @@
           "label": "S",
           "latitude": 30.45,
           "longitude": -97.14,
-          "smoke_column_mg_m2": 0.903,
-          "hrrr_aod": 0.00401,
+          "smoke_column_mg_m2": 1.786,
+          "hrrr_aod": 0.008,
           "smoke_1000ft_agl_ug_m3": null,
           "smoke_6000ft_agl_ug_m3": null
         },
@@ -532,17 +432,117 @@
           "label": "SE",
           "latitude": 30.45,
           "longitude": -95.94,
-          "smoke_column_mg_m2": 0.689,
-          "hrrr_aod": 0.00304,
+          "smoke_column_mg_m2": 1.308,
+          "hrrr_aod": 0.00586,
           "smoke_1000ft_agl_ug_m3": null,
           "smoke_6000ft_agl_ug_m3": null
         }
       ]
     },
     {
-      "valid_utc": "2026-12-31T07:00:00Z",
-      "valid_local": "2026-12-31T01:00:00-06:00",
-      "forecast_hour": 7,
+      "valid_utc": "2027-01-01T06:00:00Z",
+      "valid_local": "2027-01-01T00:00:00-06:00",
+      "forecast_hour": 18,
+      "measurement_status": {
+        "smoke_column_mg_m2": "available",
+        "hrrr_aod": "available",
+        "smoke_1000ft_agl_ug_m3": "not_sampled_or_unavailable",
+        "smoke_6000ft_agl_ug_m3": "not_sampled_or_unavailable",
+        "cams_total_aod": "available"
+      },
+      "smoke_1000ft_agl_ug_m3": null,
+      "smoke_6000ft_agl_ug_m3": null,
+      "smoke_column_mg_m2": 2.497,
+      "hrrr_aod": 0.01119,
+      "cams_total_aod": 0.08,
+      "region": [
+        {
+          "label": "NW",
+          "latitude": 32.45,
+          "longitude": -98.34,
+          "smoke_column_mg_m2": 2.254,
+          "hrrr_aod": 0.01013,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "N",
+          "latitude": 32.45,
+          "longitude": -97.14,
+          "smoke_column_mg_m2": 1.838,
+          "hrrr_aod": 0.00822,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "NE",
+          "latitude": 32.45,
+          "longitude": -95.94,
+          "smoke_column_mg_m2": 0.729,
+          "hrrr_aod": 0.00323,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "W",
+          "latitude": 31.45,
+          "longitude": -98.34,
+          "smoke_column_mg_m2": 2.577,
+          "hrrr_aod": 0.01154,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "SITE",
+          "latitude": 31.45,
+          "longitude": -97.14,
+          "smoke_column_mg_m2": 2.497,
+          "hrrr_aod": 0.01119,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "E",
+          "latitude": 31.45,
+          "longitude": -95.94,
+          "smoke_column_mg_m2": 0.776,
+          "hrrr_aod": 0.00346,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "SW",
+          "latitude": 30.45,
+          "longitude": -98.34,
+          "smoke_column_mg_m2": 1.911,
+          "hrrr_aod": 0.00856,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "S",
+          "latitude": 30.45,
+          "longitude": -97.14,
+          "smoke_column_mg_m2": 1.658,
+          "hrrr_aod": 0.00742,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "SE",
+          "latitude": 30.45,
+          "longitude": -95.94,
+          "smoke_column_mg_m2": 1.292,
+          "hrrr_aod": 0.00578,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        }
+      ]
+    },
+    {
+      "valid_utc": "2027-01-01T07:00:00Z",
+      "valid_local": "2027-01-01T01:00:00-06:00",
+      "forecast_hour": 19,
       "measurement_status": {
         "smoke_column_mg_m2": "available",
         "hrrr_aod": "available",
@@ -550,118 +550,218 @@
         "smoke_6000ft_agl_ug_m3": "available",
         "cams_total_aod": "available"
       },
-      "smoke_1000ft_agl_ug_m3": 0.5734,
-      "smoke_6000ft_agl_ug_m3": 0.1469,
-      "smoke_column_mg_m2": 0.64,
-      "hrrr_aod": 0.00286,
+      "smoke_1000ft_agl_ug_m3": 0.1914,
+      "smoke_6000ft_agl_ug_m3": 0.8034,
+      "smoke_column_mg_m2": 1.709,
+      "hrrr_aod": 0.00765,
+      "cams_total_aod": 0.09,
+      "region": [
+        {
+          "label": "NW",
+          "latitude": 32.45,
+          "longitude": -98.34,
+          "smoke_column_mg_m2": 2.231,
+          "hrrr_aod": 0.01002,
+          "smoke_1000ft_agl_ug_m3": 0.4861,
+          "smoke_6000ft_agl_ug_m3": 0.2175
+        },
+        {
+          "label": "N",
+          "latitude": 32.45,
+          "longitude": -97.14,
+          "smoke_column_mg_m2": 2.183,
+          "hrrr_aod": 0.00976,
+          "smoke_1000ft_agl_ug_m3": 0.266,
+          "smoke_6000ft_agl_ug_m3": 0.8749
+        },
+        {
+          "label": "NE",
+          "latitude": 32.45,
+          "longitude": -95.94,
+          "smoke_column_mg_m2": 0.67,
+          "hrrr_aod": 0.00299,
+          "smoke_1000ft_agl_ug_m3": 0.3191,
+          "smoke_6000ft_agl_ug_m3": 0.0605
+        },
+        {
+          "label": "W",
+          "latitude": 31.45,
+          "longitude": -98.34,
+          "smoke_column_mg_m2": 2.355,
+          "hrrr_aod": 0.01055,
+          "smoke_1000ft_agl_ug_m3": 0.4164,
+          "smoke_6000ft_agl_ug_m3": 0.869
+        },
+        {
+          "label": "SITE",
+          "latitude": 31.45,
+          "longitude": -97.14,
+          "smoke_column_mg_m2": 1.709,
+          "hrrr_aod": 0.00765,
+          "smoke_1000ft_agl_ug_m3": 0.1914,
+          "smoke_6000ft_agl_ug_m3": 0.8034
+        },
+        {
+          "label": "E",
+          "latitude": 31.45,
+          "longitude": -95.94,
+          "smoke_column_mg_m2": 0.865,
+          "hrrr_aod": 0.00387,
+          "smoke_1000ft_agl_ug_m3": 0.2746,
+          "smoke_6000ft_agl_ug_m3": 0.3689
+        },
+        {
+          "label": "SW",
+          "latitude": 30.45,
+          "longitude": -98.34,
+          "smoke_column_mg_m2": 1.522,
+          "hrrr_aod": 0.00681,
+          "smoke_1000ft_agl_ug_m3": 0.1597,
+          "smoke_6000ft_agl_ug_m3": 0.8408
+        },
+        {
+          "label": "S",
+          "latitude": 30.45,
+          "longitude": -97.14,
+          "smoke_column_mg_m2": 1.618,
+          "hrrr_aod": 0.00725,
+          "smoke_1000ft_agl_ug_m3": 0.2041,
+          "smoke_6000ft_agl_ug_m3": 1.7112
+        },
+        {
+          "label": "SE",
+          "latitude": 30.45,
+          "longitude": -95.94,
+          "smoke_column_mg_m2": 1.228,
+          "hrrr_aod": 0.0055,
+          "smoke_1000ft_agl_ug_m3": 0.1735,
+          "smoke_6000ft_agl_ug_m3": 0.7612
+        }
+      ]
+    },
+    {
+      "valid_utc": "2027-01-01T08:00:00Z",
+      "valid_local": "2027-01-01T02:00:00-06:00",
+      "forecast_hour": 20,
+      "measurement_status": {
+        "smoke_column_mg_m2": "available",
+        "hrrr_aod": "available",
+        "smoke_1000ft_agl_ug_m3": "not_sampled_or_unavailable",
+        "smoke_6000ft_agl_ug_m3": "not_sampled_or_unavailable",
+        "cams_total_aod": "available"
+      },
+      "smoke_1000ft_agl_ug_m3": null,
+      "smoke_6000ft_agl_ug_m3": null,
+      "smoke_column_mg_m2": 1.675,
+      "hrrr_aod": 0.0075,
+      "cams_total_aod": 0.11,
+      "region": [
+        {
+          "label": "NW",
+          "latitude": 32.45,
+          "longitude": -98.34,
+          "smoke_column_mg_m2": 1.647,
+          "hrrr_aod": 0.00737,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "N",
+          "latitude": 32.45,
+          "longitude": -97.14,
+          "smoke_column_mg_m2": 2.352,
+          "hrrr_aod": 0.01052,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "NE",
+          "latitude": 32.45,
+          "longitude": -95.94,
+          "smoke_column_mg_m2": 0.867,
+          "hrrr_aod": 0.00387,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "W",
+          "latitude": 31.45,
+          "longitude": -98.34,
+          "smoke_column_mg_m2": 1.286,
+          "hrrr_aod": 0.00575,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "SITE",
+          "latitude": 31.45,
+          "longitude": -97.14,
+          "smoke_column_mg_m2": 1.675,
+          "hrrr_aod": 0.0075,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "E",
+          "latitude": 31.45,
+          "longitude": -95.94,
+          "smoke_column_mg_m2": 1.144,
+          "hrrr_aod": 0.00512,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "SW",
+          "latitude": 30.45,
+          "longitude": -98.34,
+          "smoke_column_mg_m2": 1.301,
+          "hrrr_aod": 0.00583,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "S",
+          "latitude": 30.45,
+          "longitude": -97.14,
+          "smoke_column_mg_m2": 1.558,
+          "hrrr_aod": 0.00698,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        },
+        {
+          "label": "SE",
+          "latitude": 30.45,
+          "longitude": -95.94,
+          "smoke_column_mg_m2": 1.263,
+          "hrrr_aod": 0.00565,
+          "smoke_1000ft_agl_ug_m3": null,
+          "smoke_6000ft_agl_ug_m3": null
+        }
+      ]
+    },
+    {
+      "valid_utc": "2027-01-01T09:00:00Z",
+      "valid_local": "2027-01-01T03:00:00-06:00",
+      "forecast_hour": 21,
+      "measurement_status": {
+        "smoke_column_mg_m2": "available",
+        "hrrr_aod": "available",
+        "smoke_1000ft_agl_ug_m3": "not_sampled_or_unavailable",
+        "smoke_6000ft_agl_ug_m3": "not_sampled_or_unavailable",
+        "cams_total_aod": "available"
+      },
+      "smoke_1000ft_agl_ug_m3": null,
+      "smoke_6000ft_agl_ug_m3": null,
+      "smoke_column_mg_m2": 1.862,
+      "hrrr_aod": 0.00834,
       "cams_total_aod": 0.12,
       "region": [
         {
           "label": "NW",
           "latitude": 32.45,
           "longitude": -98.34,
-          "smoke_column_mg_m2": 0.99,
-          "hrrr_aod": 0.00443,
-          "smoke_1000ft_agl_ug_m3": 0.2798,
-          "smoke_6000ft_agl_ug_m3": 0.0966
-        },
-        {
-          "label": "N",
-          "latitude": 32.45,
-          "longitude": -97.14,
-          "smoke_column_mg_m2": 1.522,
-          "hrrr_aod": 0.00661,
-          "smoke_1000ft_agl_ug_m3": 0.6151,
-          "smoke_6000ft_agl_ug_m3": 0.0918
-        },
-        {
-          "label": "NE",
-          "latitude": 32.45,
-          "longitude": -95.94,
-          "smoke_column_mg_m2": 2.174,
-          "hrrr_aod": 0.00968,
-          "smoke_1000ft_agl_ug_m3": 5.0084,
-          "smoke_6000ft_agl_ug_m3": 0.0969
-        },
-        {
-          "label": "W",
-          "latitude": 31.45,
-          "longitude": -98.34,
-          "smoke_column_mg_m2": 0.753,
-          "hrrr_aod": 0.00336,
-          "smoke_1000ft_agl_ug_m3": 0.2444,
-          "smoke_6000ft_agl_ug_m3": 0.295
-        },
-        {
-          "label": "SITE",
-          "latitude": 31.45,
-          "longitude": -97.14,
-          "smoke_column_mg_m2": 0.64,
-          "hrrr_aod": 0.00286,
-          "smoke_1000ft_agl_ug_m3": 0.5734,
-          "smoke_6000ft_agl_ug_m3": 0.1469
-        },
-        {
-          "label": "E",
-          "latitude": 31.45,
-          "longitude": -95.94,
-          "smoke_column_mg_m2": 1.465,
-          "hrrr_aod": 0.00636,
-          "smoke_1000ft_agl_ug_m3": 1.4929,
-          "smoke_6000ft_agl_ug_m3": 0.1197
-        },
-        {
-          "label": "SW",
-          "latitude": 30.45,
-          "longitude": -98.34,
-          "smoke_column_mg_m2": 0.51,
-          "hrrr_aod": 0.00228,
-          "smoke_1000ft_agl_ug_m3": 0.2731,
-          "smoke_6000ft_agl_ug_m3": 0.1391
-        },
-        {
-          "label": "S",
-          "latitude": 30.45,
-          "longitude": -97.14,
-          "smoke_column_mg_m2": 1.057,
-          "hrrr_aod": 0.00469,
-          "smoke_1000ft_agl_ug_m3": 0.3628,
-          "smoke_6000ft_agl_ug_m3": 0.4505
-        },
-        {
-          "label": "SE",
-          "latitude": 30.45,
-          "longitude": -95.94,
-          "smoke_column_mg_m2": 0.718,
-          "hrrr_aod": 0.00317,
-          "smoke_1000ft_agl_ug_m3": 0.3966,
-          "smoke_6000ft_agl_ug_m3": 0.1516
-        }
-      ]
-    },
-    {
-      "valid_utc": "2026-12-31T08:00:00Z",
-      "valid_local": "2026-12-31T02:00:00-06:00",
-      "forecast_hour": 8,
-      "measurement_status": {
-        "smoke_column_mg_m2": "available",
-        "hrrr_aod": "available",
-        "smoke_1000ft_agl_ug_m3": "not_sampled_or_unavailable",
-        "smoke_6000ft_agl_ug_m3": "not_sampled_or_unavailable",
-        "cams_total_aod": "available"
-      },
-      "smoke_1000ft_agl_ug_m3": null,
-      "smoke_6000ft_agl_ug_m3": null,
-      "smoke_column_mg_m2": 0.917,
-      "hrrr_aod": 0.0041,
-      "cams_total_aod": 0.13,
-      "region": [
-        {
-          "label": "NW",
-          "latitude": 32.45,
-          "longitude": -98.34,
-          "smoke_column_mg_m2": 0.749,
-          "hrrr_aod": 0.00334,
+          "smoke_column_mg_m2": 1.416,
+          "hrrr_aod": 0.00635,
           "smoke_1000ft_agl_ug_m3": null,
           "smoke_6000ft_agl_ug_m3": null
         },
@@ -669,8 +769,8 @@
           "label": "N",
           "latitude": 32.45,
           "longitude": -97.14,
-          "smoke_column_mg_m2": 1.234,
-          "hrrr_aod": 0.00523,
+          "smoke_column_mg_m2": 2.358,
+          "hrrr_aod": 0.01055,
           "smoke_1000ft_agl_ug_m3": null,
           "smoke_6000ft_agl_ug_m3": null
         },
@@ -678,8 +778,8 @@
           "label": "NE",
           "latitude": 32.45,
           "longitude": -95.94,
-          "smoke_column_mg_m2": 1.272,
-          "hrrr_aod": 0.00562,
+          "smoke_column_mg_m2": 1.495,
+          "hrrr_aod": 0.00669,
           "smoke_1000ft_agl_ug_m3": null,
           "smoke_6000ft_agl_ug_m3": null
         },
@@ -687,8 +787,8 @@
           "label": "W",
           "latitude": 31.45,
           "longitude": -98.34,
-          "smoke_column_mg_m2": 0.391,
-          "hrrr_aod": 0.00174,
+          "smoke_column_mg_m2": 1.012,
+          "hrrr_aod": 0.00452,
           "smoke_1000ft_agl_ug_m3": null,
           "smoke_6000ft_agl_ug_m3": null
         },
@@ -696,8 +796,8 @@
           "label": "SITE",
           "latitude": 31.45,
           "longitude": -97.14,
-          "smoke_column_mg_m2": 0.917,
-          "hrrr_aod": 0.0041,
+          "smoke_column_mg_m2": 1.862,
+          "hrrr_aod": 0.00834,
           "smoke_1000ft_agl_ug_m3": null,
           "smoke_6000ft_agl_ug_m3": null
         },
@@ -705,8 +805,8 @@
           "label": "E",
           "latitude": 31.45,
           "longitude": -95.94,
-          "smoke_column_mg_m2": 1.086,
-          "hrrr_aod": 0.00472,
+          "smoke_column_mg_m2": 1.76,
+          "hrrr_aod": 0.00788,
           "smoke_1000ft_agl_ug_m3": null,
           "smoke_6000ft_agl_ug_m3": null
         },
@@ -714,8 +814,8 @@
           "label": "SW",
           "latitude": 30.45,
           "longitude": -98.34,
-          "smoke_column_mg_m2": 0.438,
-          "hrrr_aod": 0.00195,
+          "smoke_column_mg_m2": 1.106,
+          "hrrr_aod": 0.00495,
           "smoke_1000ft_agl_ug_m3": null,
           "smoke_6000ft_agl_ug_m3": null
         },
@@ -723,8 +823,8 @@
           "label": "S",
           "latitude": 30.45,
           "longitude": -97.14,
-          "smoke_column_mg_m2": 0.993,
-          "hrrr_aod": 0.0044,
+          "smoke_column_mg_m2": 1.478,
+          "hrrr_aod": 0.00662,
           "smoke_1000ft_agl_ug_m3": null,
           "smoke_6000ft_agl_ug_m3": null
         },
@@ -732,117 +832,17 @@
           "label": "SE",
           "latitude": 30.45,
           "longitude": -95.94,
-          "smoke_column_mg_m2": 0.694,
-          "hrrr_aod": 0.00307,
+          "smoke_column_mg_m2": 1.541,
+          "hrrr_aod": 0.0069,
           "smoke_1000ft_agl_ug_m3": null,
           "smoke_6000ft_agl_ug_m3": null
         }
       ]
     },
     {
-      "valid_utc": "2026-12-31T09:00:00Z",
-      "valid_local": "2026-12-31T03:00:00-06:00",
-      "forecast_hour": 9,
-      "measurement_status": {
-        "smoke_column_mg_m2": "available",
-        "hrrr_aod": "available",
-        "smoke_1000ft_agl_ug_m3": "not_sampled_or_unavailable",
-        "smoke_6000ft_agl_ug_m3": "not_sampled_or_unavailable",
-        "cams_total_aod": "available"
-      },
-      "smoke_1000ft_agl_ug_m3": null,
-      "smoke_6000ft_agl_ug_m3": null,
-      "smoke_column_mg_m2": 1.31,
-      "hrrr_aod": 0.00584,
-      "cams_total_aod": 0.13,
-      "region": [
-        {
-          "label": "NW",
-          "latitude": 32.45,
-          "longitude": -98.34,
-          "smoke_column_mg_m2": 0.381,
-          "hrrr_aod": 0.0017,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "N",
-          "latitude": 32.45,
-          "longitude": -97.14,
-          "smoke_column_mg_m2": 0.72,
-          "hrrr_aod": 0.00319,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "NE",
-          "latitude": 32.45,
-          "longitude": -95.94,
-          "smoke_column_mg_m2": 1.352,
-          "hrrr_aod": 0.00594,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "W",
-          "latitude": 31.45,
-          "longitude": -98.34,
-          "smoke_column_mg_m2": 0.446,
-          "hrrr_aod": 0.00199,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "SITE",
-          "latitude": 31.45,
-          "longitude": -97.14,
-          "smoke_column_mg_m2": 1.31,
-          "hrrr_aod": 0.00584,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "E",
-          "latitude": 31.45,
-          "longitude": -95.94,
-          "smoke_column_mg_m2": 0.755,
-          "hrrr_aod": 0.0033,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "SW",
-          "latitude": 30.45,
-          "longitude": -98.34,
-          "smoke_column_mg_m2": 0.406,
-          "hrrr_aod": 0.00181,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "S",
-          "latitude": 30.45,
-          "longitude": -97.14,
-          "smoke_column_mg_m2": 0.864,
-          "hrrr_aod": 0.00383,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        },
-        {
-          "label": "SE",
-          "latitude": 30.45,
-          "longitude": -95.94,
-          "smoke_column_mg_m2": 0.69,
-          "hrrr_aod": 0.00306,
-          "smoke_1000ft_agl_ug_m3": null,
-          "smoke_6000ft_agl_ug_m3": null
-        }
-      ]
-    },
-    {
-      "valid_utc": "2026-12-31T10:00:00Z",
-      "valid_local": "2026-12-31T04:00:00-06:00",
-      "forecast_hour": 10,
+      "valid_utc": "2027-01-01T10:00:00Z",
+      "valid_local": "2027-01-01T04:00:00-06:00",
+      "forecast_hour": 22,
       "measurement_status": {
         "smoke_column_mg_m2": "available",
         "hrrr_aod": "available",
@@ -850,92 +850,92 @@
         "smoke_6000ft_agl_ug_m3": "available",
         "cams_total_aod": "available"
       },
-      "smoke_1000ft_agl_ug_m3": 0.5498,
-      "smoke_6000ft_agl_ug_m3": 0.2985,
-      "smoke_column_mg_m2": 0.978,
-      "hrrr_aod": 0.00434,
+      "smoke_1000ft_agl_ug_m3": 0.1686,
+      "smoke_6000ft_agl_ug_m3": 1.6437,
+      "smoke_column_mg_m2": 1.833,
+      "hrrr_aod": 0.00821,
       "cams_total_aod": 0.13,
       "region": [
         {
           "label": "NW",
           "latitude": 32.45,
           "longitude": -98.34,
-          "smoke_column_mg_m2": 0.374,
-          "hrrr_aod": 0.00167,
-          "smoke_1000ft_agl_ug_m3": 0.1558,
-          "smoke_6000ft_agl_ug_m3": 0.0886
+          "smoke_column_mg_m2": 1.474,
+          "hrrr_aod": 0.00661,
+          "smoke_1000ft_agl_ug_m3": 0.1669,
+          "smoke_6000ft_agl_ug_m3": 0.5996
         },
         {
           "label": "N",
           "latitude": 32.45,
           "longitude": -97.14,
-          "smoke_column_mg_m2": 1.127,
-          "hrrr_aod": 0.00503,
-          "smoke_1000ft_agl_ug_m3": 0.8454,
-          "smoke_6000ft_agl_ug_m3": 0.2576
+          "smoke_column_mg_m2": 2.247,
+          "hrrr_aod": 0.01005,
+          "smoke_1000ft_agl_ug_m3": 0.4033,
+          "smoke_6000ft_agl_ug_m3": 1.0393
         },
         {
           "label": "NE",
           "latitude": 32.45,
           "longitude": -95.94,
-          "smoke_column_mg_m2": 1.588,
-          "hrrr_aod": 0.00693,
-          "smoke_1000ft_agl_ug_m3": 1.1257,
-          "smoke_6000ft_agl_ug_m3": 0.1023
+          "smoke_column_mg_m2": 1.773,
+          "hrrr_aod": 0.00793,
+          "smoke_1000ft_agl_ug_m3": 0.2496,
+          "smoke_6000ft_agl_ug_m3": 1.2877
         },
         {
           "label": "W",
           "latitude": 31.45,
           "longitude": -98.34,
-          "smoke_column_mg_m2": 0.385,
-          "hrrr_aod": 0.00171,
-          "smoke_1000ft_agl_ug_m3": 0.1984,
-          "smoke_6000ft_agl_ug_m3": 0.1073
+          "smoke_column_mg_m2": 0.819,
+          "hrrr_aod": 0.00366,
+          "smoke_1000ft_agl_ug_m3": 0.3126,
+          "smoke_6000ft_agl_ug_m3": 0.2215
         },
         {
           "label": "SITE",
           "latitude": 31.45,
           "longitude": -97.14,
-          "smoke_column_mg_m2": 0.978,
-          "hrrr_aod": 0.00434,
-          "smoke_1000ft_agl_ug_m3": 0.5498,
-          "smoke_6000ft_agl_ug_m3": 0.2985
+          "smoke_column_mg_m2": 1.833,
+          "hrrr_aod": 0.00821,
+          "smoke_1000ft_agl_ug_m3": 0.1686,
+          "smoke_6000ft_agl_ug_m3": 1.6437
         },
         {
           "label": "E",
           "latitude": 31.45,
           "longitude": -95.94,
-          "smoke_column_mg_m2": 0.728,
-          "hrrr_aod": 0.0032,
-          "smoke_1000ft_agl_ug_m3": 0.4473,
-          "smoke_6000ft_agl_ug_m3": 0.12
+          "smoke_column_mg_m2": 1.588,
+          "hrrr_aod": 0.00711,
+          "smoke_1000ft_agl_ug_m3": 0.2386,
+          "smoke_6000ft_agl_ug_m3": 1.1843
         },
         {
           "label": "SW",
           "latitude": 30.45,
           "longitude": -98.34,
-          "smoke_column_mg_m2": 0.395,
-          "hrrr_aod": 0.00176,
-          "smoke_1000ft_agl_ug_m3": 0.2017,
-          "smoke_6000ft_agl_ug_m3": 0.0841
+          "smoke_column_mg_m2": 1.024,
+          "hrrr_aod": 0.00458,
+          "smoke_1000ft_agl_ug_m3": 0.1373,
+          "smoke_6000ft_agl_ug_m3": 0.6792
         },
         {
           "label": "S",
           "latitude": 30.45,
           "longitude": -97.14,
-          "smoke_column_mg_m2": 0.721,
-          "hrrr_aod": 0.0032,
-          "smoke_1000ft_agl_ug_m3": 0.5609,
-          "smoke_6000ft_agl_ug_m3": 0.2743
+          "smoke_column_mg_m2": 1.302,
+          "hrrr_aod": 0.00583,
+          "smoke_1000ft_agl_ug_m3": 0.1793,
+          "smoke_6000ft_agl_ug_m3": 1.2948
         },
         {
           "label": "SE",
           "latitude": 30.45,
           "longitude": -95.94,
-          "smoke_column_mg_m2": 0.769,
-          "hrrr_aod": 0.00342,
-          "smoke_1000ft_agl_ug_m3": 0.5129,
-          "smoke_6000ft_agl_ug_m3": 0.3029
+          "smoke_column_mg_m2": 1.25,
+          "hrrr_aod": 0.00559,
+          "smoke_1000ft_agl_ug_m3": 0.2167,
+          "smoke_6000ft_agl_ug_m3": 1.0216
         }
       ]
     }
